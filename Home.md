@@ -1,2 +1,1 @@
-https://github.com/SuperMap/s3m-spec/blob/0d21f14c036d65c8c66bd9a757c07c5c562746ec/ConvertTool/IEarth_Qt/CGAL-vc110-mt-4.12.dll
 https://codeload.github.com/SuperMap/s3m-spec/zip/0d21f14c036d65c8c66bd9a757c07c5c562746ec
