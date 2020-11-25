@@ -1,0 +1,1 @@
+https://github.com/SuperMap/s3m-spec/archive/0d21f14c036d65c8c66bd9a757c07c5c562746ec.zip
